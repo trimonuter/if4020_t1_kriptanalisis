@@ -1,0 +1,5 @@
+https://crypto.interactive-maths.com/kasiski-analysis-breaking-the-code.html
+https://legacy.cryptool.org/en/cto/n-gram-analysis
+https://informatika.stei.itb.ac.id/~rinaldi.munir/Kriptografi/2025-2026/04-Ragam-cipher-klasik-bagian2-(2025).pdf
+https://en.wikipedia.org/wiki/Frequency_analysis
+https://en.wikipedia.org/wiki/Letter_frequency
